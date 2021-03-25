@@ -7,7 +7,7 @@ So given the original production timeline for this project, the main priority sh
 ### User Controls:
 * Allow the user to preset tower rotation before waves by clicking on a tower to select it, having the tower follow the mouse position, and then when deselected stop tracking the mouse.
 
-## Back End:
+### Back End:
 * Track scores and leaderboards
 
 ### User Experience/Game Design:
